@@ -1,0 +1,28 @@
+
+# Java compiled files
+*.class
+
+# Java build directories
+bin/
+out/
+target/
+
+# IDE settings
+.idea/
+*.iml
+
+# VS Code workspace settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
